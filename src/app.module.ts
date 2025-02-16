@@ -5,10 +5,9 @@ import { HeaderComponent } from "./app/header/header.component";
 import { TaskComponent } from "./app/tasks/task/task.component";
 import { TasksComponent } from "./app/tasks/tasks.component";
 import { UserComponent } from './app/user/user.component';
-
 import { BrowserModule } from '@angular/platform-browser';
-import { CardComponent } from './app/shared/card/card.component';
 import { FormsModule } from '@angular/forms';
+import { SharedModule } from './app/shared/shared.module';
 
 
 @NgModule({
@@ -16,12 +15,11 @@ import { FormsModule } from '@angular/forms';
     AppComponent,
     HeaderComponent,
     UserComponent,
-    CardComponent,
     TasksComponent,
     TaskComponent,
     NewTaskComponent],
   bootstrap: [AppComponent],
-  imports: [BrowserModule, FormsModule],
+  imports: [BrowserModule, FormsModule, SharedModule],
 })
 
 export class AppModule {
