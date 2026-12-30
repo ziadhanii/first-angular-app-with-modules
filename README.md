@@ -1,5 +1,7 @@
 # First Angular App (with Modules)
 
+**Live demo:** https://ziadhanii.github.io/first-angular-app-with-modules/
+
 A task management web application built with Angular 19 using NgModules. Users can select a user profile, view their assigned tasks, create new tasks, and mark tasks as completed.
 
 ## Technologies Used
