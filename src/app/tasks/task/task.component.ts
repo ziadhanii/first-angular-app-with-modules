@@ -1,10 +1,11 @@
 import { Component, Input, inject } from '@angular/core';
 import { type Task } from './task.model';
 import { TasksService } from '../tasks.service';
+import { CardComponent } from '../../shared/card/card.component';
 
 @Component({
   selector: 'app-task',
-  standalone: false,
+  imports: [CardComponent],
   templateUrl: './task.component.html',
   styleUrl: './task.component.css'
 })
