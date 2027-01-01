@@ -2,15 +2,15 @@
 
 **Live demo:** https://ziadhanii.github.io/first-angular-app-with-modules/
 
-A task management web application built with Angular 19 using NgModules. Users can select a user profile, view their assigned tasks, create new tasks, and mark tasks as completed.
+A task management web application built with Angular 22 using NgModules. Users can select a user profile, view their assigned tasks, create new tasks, and mark tasks as completed.
 
 ## Technologies Used
 
-- **Angular 19** (`@angular/core`, `@angular/forms`, `@angular/router`, `@angular/platform-browser`)
+- **Angular 22** (`@angular/core`, `@angular/forms`, `@angular/router`, `@angular/platform-browser`)
 - **NgModules** (`AppModule`, `SharedModule`, `TasksModule`)
-- **TypeScript 5.7**
-- **RxJS 7.8**
-- **Angular CLI 19.1** & **Karma / Jasmine** for testing
+- **TypeScript 6.0**
+- **RxJS 7.8.0**
+- **Angular CLI 22.3** & **Karma / Jasmine** for testing
 
 ## Project Structure
 
