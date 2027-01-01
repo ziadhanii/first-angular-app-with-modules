@@ -26,6 +26,14 @@ src/
 └── assets/              # Static images and user avatars
 ```
 
+## Screenshots
+
+The app, annotated. Images live in `docs/screenshots`.
+
+| | |
+|:--:|:--:|
+| <img src="docs/screenshots/user-select.png" alt="Pick a user on the left to see their tasks." width="420"> | <img src="docs/screenshots/tasks.png" alt="Each task shows its title, date and description; Add Task adds another and Complete closes one." width="420"> |
+
 ## Getting Started
 
 1. Install dependencies:
